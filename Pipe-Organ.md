@@ -54,18 +54,18 @@ The largest obstacle to completing this project is research and design. Here are
 
 Timeline
 --------
-- Source pipes, blower, and valves - COMPLETE
-- Finish CAD designs and structural computations - 4 weeks
-- Machine and assemble slide mechanisms - 2 weeks
-- Construct MIDI drive electronics - COMPLETE
-- Locate and/or build a woodbender/forms - 1 week
-- Construct main frame - 2 weeks
-- Construct main windchests - 3 weeks
-- Wiring & motor firmware - 2 weeks
-- Test, Tune and Debug - 2 weeks
-- Wood finishing - 1 week
+- Source pipes, blower, and valves - **COMPLETE**
+- Finish CAD designs and structural computations - **4 weeks**
+- Machine and assemble slide mechanisms - **2 weeks**
+- Construct MIDI drive electronics - **COMPLETE**
+- Locate and/or build a woodbender/forms - **1 week**
+- Construct main frame - **2 weeks**
+- Construct main windchests - **3 weeks**
+- Wiring & motor firmware - **2 weeks**
+- Test, Tune and Debug - **2 weeks**
+- Wood finishing - **1 week**
 
-Total: 17 weeks
+Total: **17 weeks**
 
 
 
