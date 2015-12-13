@@ -54,7 +54,9 @@ The largest obstacle to completing this project is research and design. Here are
 
 Timeline
 --------
-- Source pipes, blower, and valves - **COMPLETE**
+- Pipes - **COMPLETE**
+- Blower - **COMPLETE**
+- Valves - **COMPLETE**
 - Finish CAD designs and structural computations - **4 weeks**
 - Machine and assemble slide mechanisms - **2 weeks**
 - Construct MIDI drive electronics - **COMPLETE**
